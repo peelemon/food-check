@@ -1,0 +1,2057 @@
+﻿[
+	{
+		"name": "coca cola",
+		"calo_per_100g": 42,
+		"protein": 0,
+		"fat": 0,
+		"carbs": 10.6
+	},
+	{
+		"name": "pepsi",
+		"calo_per_100g": 44,
+		"protein": 0,
+		"fat": 0,
+		"carbs": 11
+	},
+	{
+		"name": "nước cam",
+		"calo_per_100g": 45,
+		"protein": 0.7,
+		"fat": 0.2,
+		"carbs": 10.4
+	},
+	{
+		"name": "trà sữa",
+		"calo_per_100g": 65,
+		"protein": 1.5,
+		"fat": 2.5,
+		"carbs": 9
+	},
+
+	{
+		"name": "chuối",
+		"calo_per_100g": 89,
+		"protein": 1.1,
+		"fat": 0.3,
+		"carbs": 23
+	},
+	{
+		"name": "táo",
+		"calo_per_100g": 52,
+		"protein": 0.3,
+		"fat": 0.2,
+		"carbs": 14
+	},
+	{
+		"name": "cam",
+		"calo_per_100g": 47,
+		"protein": 0.9,
+		"fat": 0.1,
+		"carbs": 12
+	},
+	{
+		"name": "xoài",
+		"calo_per_100g": 60,
+		"protein": 0.8,
+		"fat": 0.4,
+		"carbs": 15
+	},
+	{
+		"name": "dưa hấu",
+		"calo_per_100g": 30,
+		"protein": 0.6,
+		"fat": 0.2,
+		"carbs": 8
+	},
+
+	{
+		"name": "cơm trắng",
+		"calo_per_100g": 130,
+		"protein": 2.7,
+		"fat": 0.3,
+		"carbs": 28
+	},
+	{
+		"name": "cơm gạo lứt",
+		"calo_per_100g": 123,
+		"protein": 2.7,
+		"fat": 1,
+		"carbs": 25
+	},
+	{
+		"name": "bánh mì",
+		"calo_per_100g": 265,
+		"protein": 9,
+		"fat": 3.2,
+		"carbs": 49
+	},
+	{
+		"name": "phở bò",
+		"calo_per_100g": 215,
+		"protein": 10,
+		"fat": 5,
+		"carbs": 28
+	},
+	{
+		"name": "bún bò huế",
+		"calo_per_100g": 220,
+		"protein": 11,
+		"fat": 6,
+		"carbs": 30
+	},
+	{
+		"name": "bún riêu",
+		"calo_per_100g": 200,
+		"protein": 9,
+		"fat": 4,
+		"carbs": 27
+	},
+
+	{
+		"name": "thịt bò",
+		"calo_per_100g": 250,
+		"protein": 26,
+		"fat": 15,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò tái",
+		"calo_per_100g": 220,
+		"protein": 27,
+		"fat": 12,
+		"carbs": 0
+	},
+	{
+		"name": "thịt gà",
+		"calo_per_100g": 165,
+		"protein": 31,
+		"fat": 3.6,
+		"carbs": 0
+	},
+	{
+		"name": "ức gà",
+		"calo_per_100g": 110,
+		"protein": 23,
+		"fat": 1.2,
+		"carbs": 0
+	},
+	{
+		"name": "thịt heo",
+		"calo_per_100g": 242,
+		"protein": 27,
+		"fat": 14,
+		"carbs": 0
+	},
+
+	{
+		"name": "cá hồi",
+		"calo_per_100g": 208,
+		"protein": 20,
+		"fat": 13,
+		"carbs": 0
+	},
+	{
+		"name": "cá diêu hồng",
+		"calo_per_100g": 128,
+		"protein": 26,
+		"fat": 2.7,
+		"carbs": 0
+	},
+	{
+		"name": "cá basa",
+		"calo_per_100g": 90,
+		"protein": 15,
+		"fat": 2.5,
+		"carbs": 0
+	},
+	{
+		"name": "tôm",
+		"calo_per_100g": 99,
+		"protein": 24,
+		"fat": 0.3,
+		"carbs": 0
+	},
+
+	{
+		"name": "trứng gà",
+		"calo_per_100g": 155,
+		"protein": 13,
+		"fat": 11,
+		"carbs": 1.1
+	},
+	{
+		"name": "trứng luộc",
+		"calo_per_100g": 78,
+		"protein": 6,
+		"fat": 5,
+		"carbs": 0.6
+	},
+	{
+		"name": "đậu hũ",
+		"calo_per_100g": 76,
+		"protein": 8,
+		"fat": 4.8,
+		"carbs": 1.9
+	},
+
+	{
+		"name": "sữa tươi",
+		"calo_per_100g": 42,
+		"protein": 3.4,
+		"fat": 1,
+		"carbs": 5
+	},
+	{
+		"name": "sữa đặc",
+		"calo_per_100g": 321,
+		"protein": 7.9,
+		"fat": 8.7,
+		"carbs": 55
+	},
+
+	{
+		"name": "khoai lang",
+		"calo_per_100g": 86,
+		"protein": 1.6,
+		"fat": 0.1,
+		"carbs": 20
+	},
+	{
+		"name": "khoai tây",
+		"calo_per_100g": 77,
+		"protein": 2,
+		"fat": 0.1,
+		"carbs": 17
+	},
+
+	{
+		"name": "rau muống",
+		"calo_per_100g": 19,
+		"protein": 2.6,
+		"fat": 0.2,
+		"carbs": 3.1
+	},
+	{
+		"name": "bông cải xanh",
+		"calo_per_100g": 34,
+		"protein": 2.8,
+		"fat": 0.4,
+		"carbs": 7
+	},
+	{
+		"name": "cà rốt",
+		"calo_per_100g": 41,
+		"protein": 0.9,
+		"fat": 0.2,
+		"carbs": 10
+	},
+
+	{
+		"name": "mít sấy",
+		"calo_per_100g": 350,
+		"protein": 2.5,
+		"fat": 0.6,
+		"carbs": 85
+	},
+	{
+		"name": "bánh bao",
+		"calo_per_100g": 215,
+		"protein": 7,
+		"fat": 6,
+		"carbs": 33
+	},
+	{
+		"name": "bánh giò",
+		"calo_per_100g": 190,
+		"protein": 6,
+		"fat": 8,
+		"carbs": 25
+	},
+	{
+		"name": "bánh cuốn",
+		"calo_per_100g": 140,
+		"protein": 5,
+		"fat": 2,
+		"carbs": 26
+	},
+	{
+		"name": "bánh xèo",
+		"calo_per_100g": 230,
+		"protein": 6,
+		"fat": 10,
+		"carbs": 28
+	},
+	{
+		"name": "bánh khọt",
+		"calo_per_100g": 240,
+		"protein": 7,
+		"fat": 11,
+		"carbs": 27
+	},
+
+	{
+		"name": "xôi mặn",
+		"calo_per_100g": 260,
+		"protein": 7,
+		"fat": 6,
+		"carbs": 45
+	},
+	{
+		"name": "xôi xéo",
+		"calo_per_100g": 300,
+		"protein": 6,
+		"fat": 8,
+		"carbs": 50
+	},
+
+	{
+		"name": "cháo gà",
+		"calo_per_100g": 120,
+		"protein": 7,
+		"fat": 3,
+		"carbs": 15
+	},
+	{
+		"name": "cháo lòng",
+		"calo_per_100g": 130,
+		"protein": 8,
+		"fat": 4,
+		"carbs": 14
+	},
+
+	{
+		"name": "hủ tiếu",
+		"calo_per_100g": 210,
+		"protein": 9,
+		"fat": 4,
+		"carbs": 32
+	},
+	{
+		"name": "miến gà",
+		"calo_per_100g": 180,
+		"protein": 10,
+		"fat": 3,
+		"carbs": 28
+	},
+
+	{
+		"name": "pizza",
+		"calo_per_100g": 266,
+		"protein": 11,
+		"fat": 10,
+		"carbs": 33
+	},
+	{
+		"name": "hamburger",
+		"calo_per_100g": 295,
+		"protein": 17,
+		"fat": 12,
+		"carbs": 24
+	},
+	{
+		"name": "khoai tây chiên",
+		"calo_per_100g": 312,
+		"protein": 3.4,
+		"fat": 15,
+		"carbs": 41
+	},
+
+	{
+		"name": "bắp rang",
+		"calo_per_100g": 387,
+		"protein": 13,
+		"fat": 4.5,
+		"carbs": 78
+	},
+	{
+		"name": "snack khoai tây",
+		"calo_per_100g": 536,
+		"protein": 7,
+		"fat": 35,
+		"carbs": 53
+	},
+
+	{
+		"name": "sữa chua",
+		"calo_per_100g": 59,
+		"protein": 10,
+		"fat": 0.4,
+		"carbs": 3.6
+	},
+	{
+		"name": "sữa chua nha đam",
+		"calo_per_100g": 70,
+		"protein": 2,
+		"fat": 0.5,
+		"carbs": 15
+	},
+
+	{
+		"name": "bơ",
+		"calo_per_100g": 160,
+		"protein": 2,
+		"fat": 15,
+		"carbs": 9
+	},
+	{
+		"name": "đậu phộng",
+		"calo_per_100g": 567,
+		"protein": 26,
+		"fat": 49,
+		"carbs": 16
+	},
+	{
+		"name": "hạt điều",
+		"calo_per_100g": 553,
+		"protein": 18,
+		"fat": 44,
+		"carbs": 30
+	},
+
+	{
+		"name": "mì gói",
+		"calo_per_100g": 470,
+		"protein": 10,
+		"fat": 18,
+		"carbs": 60
+	},
+	{
+		"name": "whey protein",
+		"calo_per_100g": 400,
+		"protein": 80,
+		"fat": 7,
+		"carbs": 10
+	},
+	{
+		"name": "whey isolate",
+		"calo_per_100g": 370,
+		"protein": 90,
+		"fat": 3,
+		"carbs": 5
+	},
+
+	{
+		"name": "yến mạch",
+		"calo_per_100g": 389,
+		"protein": 17,
+		"fat": 7,
+		"carbs": 66
+	},
+	{
+		"name": "granola",
+		"calo_per_100g": 471,
+		"protein": 10,
+		"fat": 20,
+		"carbs": 64
+	},
+
+	{
+		"name": "ức gà luộc",
+		"calo_per_100g": 110,
+		"protein": 23,
+		"fat": 1.2,
+		"carbs": 0
+	},
+	{
+		"name": "ức gà áp chảo",
+		"calo_per_100g": 165,
+		"protein": 31,
+		"fat": 3.6,
+		"carbs": 0
+	},
+
+	{
+		"name": "thịt bò nạc",
+		"calo_per_100g": 200,
+		"protein": 26,
+		"fat": 10,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò bít tết",
+		"calo_per_100g": 271,
+		"protein": 25,
+		"fat": 19,
+		"carbs": 0
+	},
+
+	{
+		"name": "cá ngừ",
+		"calo_per_100g": 132,
+		"protein": 28,
+		"fat": 1,
+		"carbs": 0
+	},
+	{
+		"name": "cá thu",
+		"calo_per_100g": 189,
+		"protein": 19,
+		"fat": 12,
+		"carbs": 0
+	},
+
+	{
+		"name": "lòng trắng trứng",
+		"calo_per_100g": 52,
+		"protein": 11,
+		"fat": 0.2,
+		"carbs": 0.7
+	},
+	{
+		"name": "trứng chiên",
+		"calo_per_100g": 196,
+		"protein": 13,
+		"fat": 15,
+		"carbs": 1.5
+	},
+
+	{
+		"name": "đậu đen",
+		"calo_per_100g": 132,
+		"protein": 9,
+		"fat": 0.5,
+		"carbs": 24
+	},
+	{
+		"name": "đậu xanh",
+		"calo_per_100g": 105,
+		"protein": 7,
+		"fat": 0.4,
+		"carbs": 19
+	},
+	{
+		"name": "đậu đỏ",
+		"calo_per_100g": 127,
+		"protein": 8.7,
+		"fat": 0.5,
+		"carbs": 23
+	},
+
+	{
+		"name": "hạnh nhân",
+		"calo_per_100g": 579,
+		"protein": 21,
+		"fat": 50,
+		"carbs": 22
+	},
+	{
+		"name": "hạt chia",
+		"calo_per_100g": 486,
+		"protein": 17,
+		"fat": 31,
+		"carbs": 42
+	},
+	{
+		"name": "hạt óc chó",
+		"calo_per_100g": 654,
+		"protein": 15,
+		"fat": 65,
+		"carbs": 14
+	},
+
+	{
+		"name": "bơ đậu phộng",
+		"calo_per_100g": 588,
+		"protein": 25,
+		"fat": 50,
+		"carbs": 20
+	},
+
+	{
+		"name": "salad rau củ",
+		"calo_per_100g": 60,
+		"protein": 2,
+		"fat": 2,
+		"carbs": 8
+	},
+	{
+		"name": "salad ức gà",
+		"calo_per_100g": 120,
+		"protein": 15,
+		"fat": 3,
+		"carbs": 6
+	},
+
+	{
+		"name": "sinh tố chuối",
+		"calo_per_100g": 90,
+		"protein": 2,
+		"fat": 1,
+		"carbs": 20
+	},
+	{
+		"name": "sinh tố bơ",
+		"calo_per_100g": 160,
+		"protein": 2,
+		"fat": 9,
+		"carbs": 18
+	},
+
+	{
+		"name": "mật ong",
+		"calo_per_100g": 304,
+		"protein": 0.3,
+		"fat": 0,
+		"carbs": 82
+	},
+	{
+		"name": "đường nâu",
+		"calo_per_100g": 380,
+		"protein": 0,
+		"fat": 0,
+		"carbs": 98
+	},
+
+	{
+		"name": "nước lọc",
+		"calo_per_100g": 0,
+		"protein": 0,
+		"fat": 0,
+		"carbs": 0
+	},
+	{
+		"name": "nước dừa",
+		"calo_per_100g": 19,
+		"protein": 0.7,
+		"fat": 0.2,
+		"carbs": 3.7
+	},
+
+	{
+		"name": "bún gạo lứt",
+		"calo_per_100g": 110,
+		"protein": 2.6,
+		"fat": 0.9,
+		"carbs": 23
+	},
+	{
+		"name": "mì ý",
+		"calo_per_100g": 131,
+		"protein": 5,
+		"fat": 1.1,
+		"carbs": 25
+	},
+	{
+		"name": "cơm tấm",
+		"calo_per_100g": 240,
+		"protein": 6,
+		"fat": 6,
+		"carbs": 42
+	},
+	{
+		"name": "cơm sườn",
+		"calo_per_100g": 260,
+		"protein": 9,
+		"fat": 8,
+		"carbs": 40
+	},
+	{
+		"name": "cơm gà xối mỡ",
+		"calo_per_100g": 290,
+		"protein": 12,
+		"fat": 10,
+		"carbs": 38
+	},
+	{
+		"name": "cơm chiên trứng",
+		"calo_per_100g": 230,
+		"protein": 6,
+		"fat": 7,
+		"carbs": 36
+	},
+	{
+		"name": "cơm chiên hải sản",
+		"calo_per_100g": 250,
+		"protein": 10,
+		"fat": 8,
+		"carbs": 35
+	},
+
+	{
+		"name": "canh chua cá",
+		"calo_per_100g": 60,
+		"protein": 6,
+		"fat": 2,
+		"carbs": 4
+	},
+	{
+		"name": "canh cải",
+		"calo_per_100g": 20,
+		"protein": 1.5,
+		"fat": 0.3,
+		"carbs": 3
+	},
+	{
+		"name": "canh rau ngót",
+		"calo_per_100g": 25,
+		"protein": 2,
+		"fat": 0.4,
+		"carbs": 3
+	},
+
+	{
+		"name": "thịt kho trứng",
+		"calo_per_100g": 280,
+		"protein": 14,
+		"fat": 22,
+		"carbs": 3
+	},
+	{
+		"name": "cá kho tộ",
+		"calo_per_100g": 200,
+		"protein": 18,
+		"fat": 12,
+		"carbs": 2
+	},
+	{
+		"name": "thịt rang",
+		"calo_per_100g": 310,
+		"protein": 15,
+		"fat": 26,
+		"carbs": 2
+	},
+
+	{
+		"name": "bún chả",
+		"calo_per_100g": 220,
+		"protein": 10,
+		"fat": 7,
+		"carbs": 28
+	},
+	{
+		"name": "bún thịt nướng",
+		"calo_per_100g": 230,
+		"protein": 11,
+		"fat": 6,
+		"carbs": 32
+	},
+	{
+		"name": "bún mắm",
+		"calo_per_100g": 210,
+		"protein": 9,
+		"fat": 5,
+		"carbs": 30
+	},
+
+	{
+		"name": "phở gà",
+		"calo_per_100g": 190,
+		"protein": 9,
+		"fat": 4,
+		"carbs": 27
+	},
+	{
+		"name": "hủ tiếu nam vang",
+		"calo_per_100g": 225,
+		"protein": 10,
+		"fat": 5,
+		"carbs": 32
+	},
+	{
+		"name": "mì quảng",
+		"calo_per_100g": 230,
+		"protein": 11,
+		"fat": 7,
+		"carbs": 30
+	},
+
+	{
+		"name": "bánh bột lọc",
+		"calo_per_100g": 160,
+		"protein": 4,
+		"fat": 2,
+		"carbs": 32
+	},
+	{
+		"name": "bánh nậm",
+		"calo_per_100g": 150,
+		"protein": 3,
+		"fat": 2,
+		"carbs": 30
+	},
+
+	{
+		"name": "chuối sấy",
+		"calo_per_100g": 346,
+		"protein": 3.9,
+		"fat": 1.8,
+		"carbs": 88
+	},
+	{
+		"name": "xoài sấy",
+		"calo_per_100g": 330,
+		"protein": 2,
+		"fat": 1,
+		"carbs": 80
+	},
+	{
+		"name": "mít sấy giòn",
+		"calo_per_100g": 360,
+		"protein": 2.5,
+		"fat": 0.8,
+		"carbs": 85
+	},
+
+	{
+		"name": "nho",
+		"calo_per_100g": 69,
+		"protein": 0.7,
+		"fat": 0.2,
+		"carbs": 18
+	},
+	{
+		"name": "dâu tây",
+		"calo_per_100g": 32,
+		"protein": 0.7,
+		"fat": 0.3,
+		"carbs": 7.7
+	},
+	{
+		"name": "lê",
+		"calo_per_100g": 57,
+		"protein": 0.4,
+		"fat": 0.1,
+		"carbs": 15
+	},
+	{
+		"name": "kiwi",
+		"calo_per_100g": 61,
+		"protein": 1.1,
+		"fat": 0.5,
+		"carbs": 15
+	},
+
+	{
+		"name": "xúc xích",
+		"calo_per_100g": 301,
+		"protein": 12,
+		"fat": 27,
+		"carbs": 2
+	},
+	{
+		"name": "lạp xưởng",
+		"calo_per_100g": 455,
+		"protein": 14,
+		"fat": 38,
+		"carbs": 15
+	},
+
+	{
+		"name": "pate",
+		"calo_per_100g": 320,
+		"protein": 11,
+		"fat": 28,
+		"carbs": 4
+	},
+	{
+		"name": "chả lụa",
+		"calo_per_100g": 215,
+		"protein": 21,
+		"fat": 15,
+		"carbs": 1
+	},
+
+	{
+		"name": "pizza hải sản",
+		"calo_per_100g": 270,
+		"protein": 12,
+		"fat": 11,
+		"carbs": 33
+	},
+	{
+		"name": "pizza pepperoni",
+		"calo_per_100g": 300,
+		"protein": 14,
+		"fat": 13,
+		"carbs": 35
+	},
+
+	{
+		"name": "gà rán",
+		"calo_per_100g": 320,
+		"protein": 15,
+		"fat": 20,
+		"carbs": 20
+	},
+	{
+		"name": "gà quay",
+		"calo_per_100g": 239,
+		"protein": 27,
+		"fat": 14,
+		"carbs": 0
+	},
+
+	{
+		"name": "sandwich trứng",
+		"calo_per_100g": 250,
+		"protein": 9,
+		"fat": 7,
+		"carbs": 35
+	},
+	{
+		"name": "sandwich thịt",
+		"calo_per_100g": 270,
+		"protein": 11,
+		"fat": 8,
+		"carbs": 36
+	},
+
+	{
+		"name": "bánh quy",
+		"calo_per_100g": 502,
+		"protein": 6,
+		"fat": 24,
+		"carbs": 67
+	},
+	{
+		"name": "socola sữa",
+		"calo_per_100g": 535,
+		"protein": 8,
+		"fat": 30,
+		"carbs": 59
+	},
+
+	{
+		"name": "kem vani",
+		"calo_per_100g": 207,
+		"protein": 3.5,
+		"fat": 11,
+		"carbs": 24
+	},
+	{
+		"name": "kem socola",
+		"calo_per_100g": 216,
+		"protein": 3.8,
+		"fat": 12,
+		"carbs": 25
+	},
+	{
+		"name": "thịt lợn luộc",
+		"calo_per_100g": 242,
+		"protein": 27,
+		"fat": 14,
+		"carbs": 0
+	},
+	{
+		"name": "thịt lợn hấp",
+		"calo_per_100g": 235,
+		"protein": 26,
+		"fat": 13,
+		"carbs": 0
+	},
+	{
+		"name": "thịt lợn chiên",
+		"calo_per_100g": 320,
+		"protein": 22,
+		"fat": 26,
+		"carbs": 0
+	},
+	{
+		"name": "thịt lợn quay",
+		"calo_per_100g": 330,
+		"protein": 21,
+		"fat": 28,
+		"carbs": 0
+	},
+	{
+		"name": "thịt lợn nướng",
+		"calo_per_100g": 310,
+		"protein": 23,
+		"fat": 24,
+		"carbs": 0
+	},
+	{
+		"name": "thịt lợn kho",
+		"calo_per_100g": 295,
+		"protein": 18,
+		"fat": 22,
+		"carbs": 3
+	},
+	{
+		"name": "thịt lợn rang",
+		"calo_per_100g": 335,
+		"protein": 20,
+		"fat": 29,
+		"carbs": 2
+	},
+	{
+		"name": "thịt lợn xào",
+		"calo_per_100g": 305,
+		"protein": 21,
+		"fat": 24,
+		"carbs": 2
+	},
+
+	{
+		"name": "ba chỉ lợn luộc",
+		"calo_per_100g": 518,
+		"protein": 9,
+		"fat": 53,
+		"carbs": 0
+	},
+	{
+		"name": "ba chỉ lợn chiên",
+		"calo_per_100g": 560,
+		"protein": 8,
+		"fat": 58,
+		"carbs": 0
+	},
+	{
+		"name": "ba chỉ lợn nướng",
+		"calo_per_100g": 540,
+		"protein": 9,
+		"fat": 55,
+		"carbs": 0
+	},
+	{
+		"name": "ba chỉ lợn kho",
+		"calo_per_100g": 520,
+		"protein": 8,
+		"fat": 50,
+		"carbs": 4
+	},
+
+	{
+		"name": "sườn lợn luộc",
+		"calo_per_100g": 290,
+		"protein": 24,
+		"fat": 21,
+		"carbs": 0
+	},
+	{
+		"name": "sườn lợn nướng",
+		"calo_per_100g": 360,
+		"protein": 23,
+		"fat": 30,
+		"carbs": 0
+	},
+	{
+		"name": "sườn lợn chiên",
+		"calo_per_100g": 380,
+		"protein": 22,
+		"fat": 33,
+		"carbs": 1
+	},
+	{
+		"name": "sườn xào chua ngọt",
+		"calo_per_100g": 395,
+		"protein": 20,
+		"fat": 30,
+		"carbs": 10
+	},
+
+	{
+		"name": "giò lợn luộc",
+		"calo_per_100g": 330,
+		"protein": 17,
+		"fat": 30,
+		"carbs": 0
+	},
+	{
+		"name": "chân giò hầm",
+		"calo_per_100g": 350,
+		"protein": 18,
+		"fat": 32,
+		"carbs": 0
+	},
+
+	{
+		"name": "thịt lợn nạc",
+		"calo_per_100g": 170,
+		"protein": 29,
+		"fat": 7,
+		"carbs": 0
+	},
+	{
+		"name": "thịt lợn nạc chiên",
+		"calo_per_100g": 260,
+		"protein": 25,
+		"fat": 18,
+		"carbs": 0
+	},
+	{
+		"name": "thịt lợn nạc xào",
+		"calo_per_100g": 240,
+		"protein": 26,
+		"fat": 16,
+		"carbs": 2
+	},
+	{
+		"name": "thịt gà luộc",
+		"calo_per_100g": 165,
+		"protein": 31,
+		"fat": 3.6,
+		"carbs": 0
+	},
+	{
+		"name": "thịt gà hấp",
+		"calo_per_100g": 160,
+		"protein": 30,
+		"fat": 3.2,
+		"carbs": 0
+	},
+	{
+		"name": "thịt gà chiên",
+		"calo_per_100g": 295,
+		"protein": 22,
+		"fat": 20,
+		"carbs": 8
+	},
+	{
+		"name": "thịt gà rán",
+		"calo_per_100g": 320,
+		"protein": 15,
+		"fat": 20,
+		"carbs": 20
+	},
+	{
+		"name": "thịt gà quay",
+		"calo_per_100g": 239,
+		"protein": 27,
+		"fat": 14,
+		"carbs": 0
+	},
+	{
+		"name": "thịt gà nướng",
+		"calo_per_100g": 210,
+		"protein": 28,
+		"fat": 10,
+		"carbs": 0
+	},
+	{
+		"name": "thịt gà xào",
+		"calo_per_100g": 220,
+		"protein": 25,
+		"fat": 12,
+		"carbs": 3
+	},
+	{
+		"name": "thịt gà kho",
+		"calo_per_100g": 230,
+		"protein": 24,
+		"fat": 13,
+		"carbs": 4
+	},
+
+	{
+		"name": "ức gà luộc",
+		"calo_per_100g": 110,
+		"protein": 23,
+		"fat": 1.2,
+		"carbs": 0
+	},
+	{
+		"name": "ức gà hấp",
+		"calo_per_100g": 108,
+		"protein": 23,
+		"fat": 1.1,
+		"carbs": 0
+	},
+	{
+		"name": "ức gà áp chảo",
+		"calo_per_100g": 165,
+		"protein": 31,
+		"fat": 3.6,
+		"carbs": 0
+	},
+	{
+		"name": "ức gà chiên",
+		"calo_per_100g": 195,
+		"protein": 29,
+		"fat": 6,
+		"carbs": 1
+	},
+
+	{
+		"name": "đùi gà luộc",
+		"calo_per_100g": 180,
+		"protein": 28,
+		"fat": 6,
+		"carbs": 0
+	},
+	{
+		"name": "đùi gà chiên",
+		"calo_per_100g": 280,
+		"protein": 21,
+		"fat": 21,
+		"carbs": 6
+	},
+	{
+		"name": "đùi gà nướng",
+		"calo_per_100g": 250,
+		"protein": 24,
+		"fat": 16,
+		"carbs": 0
+	},
+
+	{
+		"name": "cánh gà chiên",
+		"calo_per_100g": 320,
+		"protein": 18,
+		"fat": 26,
+		"carbs": 6
+	},
+	{
+		"name": "cánh gà nướng",
+		"calo_per_100g": 290,
+		"protein": 20,
+		"fat": 22,
+		"carbs": 2
+	},
+	{
+		"name": "thịt bò luộc",
+		"calo_per_100g": 215,
+		"protein": 26,
+		"fat": 12,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò hấp",
+		"calo_per_100g": 210,
+		"protein": 27,
+		"fat": 11,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò xào",
+		"calo_per_100g": 250,
+		"protein": 25,
+		"fat": 17,
+		"carbs": 2
+	},
+	{
+		"name": "thịt bò chiên",
+		"calo_per_100g": 300,
+		"protein": 24,
+		"fat": 23,
+		"carbs": 1
+	},
+	{
+		"name": "thịt bò nướng",
+		"calo_per_100g": 280,
+		"protein": 26,
+		"fat": 20,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò kho",
+		"calo_per_100g": 270,
+		"protein": 22,
+		"fat": 20,
+		"carbs": 3
+	},
+
+	{
+		"name": "thịt bò nạc",
+		"calo_per_100g": 170,
+		"protein": 29,
+		"fat": 7,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò nạc xào",
+		"calo_per_100g": 220,
+		"protein": 28,
+		"fat": 12,
+		"carbs": 2
+	},
+
+	{
+		"name": "bò bít tết",
+		"calo_per_100g": 271,
+		"protein": 25,
+		"fat": 19,
+		"carbs": 0
+	},
+	{
+		"name": "bò lúc lắc",
+		"calo_per_100g": 285,
+		"protein": 23,
+		"fat": 21,
+		"carbs": 4
+	},
+	{
+		"name": "bò kho",
+		"calo_per_100g": 260,
+		"protein": 21,
+		"fat": 18,
+		"carbs": 5
+	},
+
+	{
+		"name": "gân bò hầm",
+		"calo_per_100g": 190,
+		"protein": 28,
+		"fat": 8,
+		"carbs": 0
+	},
+	{
+		"name": "đuôi bò hầm",
+		"calo_per_100g": 340,
+		"protein": 19,
+		"fat": 30,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò luộc",
+		"calo_per_100g": 215,
+		"protein": 26,
+		"fat": 12,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò hấp",
+		"calo_per_100g": 210,
+		"protein": 27,
+		"fat": 11,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò xào",
+		"calo_per_100g": 250,
+		"protein": 25,
+		"fat": 17,
+		"carbs": 2
+	},
+	{
+		"name": "thịt bò chiên",
+		"calo_per_100g": 300,
+		"protein": 24,
+		"fat": 23,
+		"carbs": 1
+	},
+	{
+		"name": "thịt bò nướng",
+		"calo_per_100g": 280,
+		"protein": 26,
+		"fat": 20,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò kho",
+		"calo_per_100g": 270,
+		"protein": 22,
+		"fat": 20,
+		"carbs": 3
+	},
+
+	{
+		"name": "thịt bò nạc",
+		"calo_per_100g": 170,
+		"protein": 29,
+		"fat": 7,
+		"carbs": 0
+	},
+	{
+		"name": "thịt bò nạc xào",
+		"calo_per_100g": 220,
+		"protein": 28,
+		"fat": 12,
+		"carbs": 2
+	},
+
+	{
+		"name": "bò bít tết",
+		"calo_per_100g": 271,
+		"protein": 25,
+		"fat": 19,
+		"carbs": 0
+	},
+	{
+		"name": "bò lúc lắc",
+		"calo_per_100g": 285,
+		"protein": 23,
+		"fat": 21,
+		"carbs": 4
+	},
+	{
+		"name": "bò kho",
+		"calo_per_100g": 260,
+		"protein": 21,
+		"fat": 18,
+		"carbs": 5
+	},
+
+	{
+		"name": "gân bò hầm",
+		"calo_per_100g": 190,
+		"protein": 28,
+		"fat": 8,
+		"carbs": 0
+	},
+	{
+		"name": "đuôi bò hầm",
+		"calo_per_100g": 340,
+		"protein": 19,
+		"fat": 30,
+		"carbs": 0
+	},
+	{
+		"name": "tôm luộc",
+		"calo_per_100g": 99,
+		"protein": 24,
+		"fat": 0.3,
+		"carbs": 0
+	},
+	{
+		"name": "tôm hấp",
+		"calo_per_100g": 95,
+		"protein": 23,
+		"fat": 0.2,
+		"carbs": 0
+	},
+	{
+		"name": "tôm chiên",
+		"calo_per_100g": 240,
+		"protein": 18,
+		"fat": 16,
+		"carbs": 8
+	},
+	{
+		"name": "tôm rang",
+		"calo_per_100g": 210,
+		"protein": 20,
+		"fat": 12,
+		"carbs": 2
+	},
+
+	{
+		"name": "mực luộc",
+		"calo_per_100g": 92,
+		"protein": 16,
+		"fat": 1.4,
+		"carbs": 3
+	},
+	{
+		"name": "mực chiên",
+		"calo_per_100g": 220,
+		"protein": 15,
+		"fat": 14,
+		"carbs": 10
+	},
+	{
+		"name": "mực nướng",
+		"calo_per_100g": 165,
+		"protein": 18,
+		"fat": 6,
+		"carbs": 4
+	},
+
+	{
+		"name": "bạch tuộc luộc",
+		"calo_per_100g": 82,
+		"protein": 14,
+		"fat": 1,
+		"carbs": 2
+	},
+	{
+		"name": "bạch tuộc nướng",
+		"calo_per_100g": 140,
+		"protein": 18,
+		"fat": 4,
+		"carbs": 3
+	},
+	{
+		"name": "trứng gà luộc",
+		"calo_per_100g": 155,
+		"protein": 13,
+		"fat": 11,
+		"carbs": 1
+	},
+	{
+		"name": "trứng gà chiên",
+		"calo_per_100g": 196,
+		"protein": 13,
+		"fat": 15,
+		"carbs": 2
+	},
+	{
+		"name": "trứng gà ốp la",
+		"calo_per_100g": 196,
+		"protein": 13,
+		"fat": 15,
+		"carbs": 2
+	},
+	{
+		"name": "trứng gà kho",
+		"calo_per_100g": 165,
+		"protein": 12,
+		"fat": 12,
+		"carbs": 3
+	},
+
+	{
+		"name": "trứng vịt luộc",
+		"calo_per_100g": 185,
+		"protein": 13,
+		"fat": 14,
+		"carbs": 1
+	},
+	{
+		"name": "trứng cút luộc",
+		"calo_per_100g": 158,
+		"protein": 13,
+		"fat": 11,
+		"carbs": 1
+	},
+	{
+		"name": "rau muống luộc",
+		"calo_per_100g": 20,
+		"protein": 2,
+		"fat": 0.2,
+		"carbs": 3
+	},
+	{
+		"name": "rau muống xào",
+		"calo_per_100g": 90,
+		"protein": 3,
+		"fat": 6,
+		"carbs": 5
+	},
+
+	{
+		"name": "bông cải luộc",
+		"calo_per_100g": 34,
+		"protein": 2.8,
+		"fat": 0.4,
+		"carbs": 7
+	},
+	{
+		"name": "bông cải xào",
+		"calo_per_100g": 85,
+		"protein": 3,
+		"fat": 6,
+		"carbs": 6
+	},
+
+	{
+		"name": "cà rốt luộc",
+		"calo_per_100g": 41,
+		"protein": 1,
+		"fat": 0.2,
+		"carbs": 10
+	},
+	{
+		"name": "cà rốt xào",
+		"calo_per_100g": 90,
+		"protein": 1.5,
+		"fat": 5,
+		"carbs": 10
+	},
+	{
+		"name": "cơm trắng",
+		"calo_per_100g": 130,
+		"protein": 2.7,
+		"fat": 0.3,
+		"carbs": 28
+	},
+	{
+		"name": "cơm gạo lứt",
+		"calo_per_100g": 112,
+		"protein": 2.6,
+		"fat": 0.9,
+		"carbs": 23
+	},
+
+	{
+		"name": "bánh mì trắng",
+		"calo_per_100g": 265,
+		"protein": 9,
+		"fat": 3.2,
+		"carbs": 49
+	},
+	{
+		"name": "bánh mì thịt",
+		"calo_per_100g": 450,
+		"protein": 15,
+		"fat": 20,
+		"carbs": 45
+	},
+
+	{
+		"name": "khoai lang luộc",
+		"calo_per_100g": 86,
+		"protein": 1.6,
+		"fat": 0.1,
+		"carbs": 20
+	},
+	{
+		"name": "khoai tây chiên",
+		"calo_per_100g": 312,
+		"protein": 3.4,
+		"fat": 15,
+		"carbs": 41
+	},
+
+	{
+		"name": "chuối chín",
+		"calo_per_100g": 89,
+		"protein": 1.1,
+		"fat": 0.3,
+		"carbs": 23
+	},
+	{
+		"name": "táo",
+		"calo_per_100g": 52,
+		"protein": 0.3,
+		"fat": 0.2,
+		"carbs": 14
+	},
+	{
+		"name": "cơm trắng",
+		"calo_per_100g": 130,
+		"protein": 2.7,
+		"fat": 0.3,
+		"carbs": 28
+	},
+	{
+		"name": "cơm gạo lứt",
+		"calo_per_100g": 112,
+		"protein": 2.6,
+		"fat": 0.9,
+		"carbs": 23
+	},
+
+	{
+		"name": "bánh mì trắng",
+		"calo_per_100g": 265,
+		"protein": 9,
+		"fat": 3.2,
+		"carbs": 49
+	},
+	{
+		"name": "bánh mì thịt",
+		"calo_per_100g": 450,
+		"protein": 15,
+		"fat": 20,
+		"carbs": 45
+	},
+
+	{
+		"name": "khoai lang luộc",
+		"calo_per_100g": 86,
+		"protein": 1.6,
+		"fat": 0.1,
+		"carbs": 20
+	},
+	{
+		"name": "khoai tây chiên",
+		"calo_per_100g": 312,
+		"protein": 3.4,
+		"fat": 15,
+		"carbs": 41
+	},
+
+	{
+		"name": "chuối chín",
+		"calo_per_100g": 89,
+		"protein": 1.1,
+		"fat": 0.3,
+		"carbs": 23
+	},
+	{
+		"name": "táo",
+		"calo_per_100g": 52,
+		"protein": 0.3,
+		"fat": 0.2,
+		"carbs": 14
+	},
+	{
+		"name": "hamburger bò",
+		"calo_per_100g": 295,
+		"protein": 17,
+		"fat": 14,
+		"carbs": 24
+	},
+	{
+		"name": "burger gà",
+		"calo_per_100g": 260,
+		"protein": 15,
+		"fat": 12,
+		"carbs": 22
+	},
+	{
+		"name": "pizza phô mai",
+		"calo_per_100g": 266,
+		"protein": 11,
+		"fat": 10,
+		"carbs": 33
+	},
+	{
+		"name": "pizza pepperoni",
+		"calo_per_100g": 300,
+		"protein": 13,
+		"fat": 13,
+		"carbs": 36
+	},
+	{
+		"name": "gà rán kfc",
+		"calo_per_100g": 320,
+		"protein": 15,
+		"fat": 20,
+		"carbs": 20
+	},
+	{
+		"name": "khoai tây chiên fastfood",
+		"calo_per_100g": 312,
+		"protein": 3,
+		"fat": 15,
+		"carbs": 41
+	},
+	{
+		"name": "hotdog",
+		"calo_per_100g": 290,
+		"protein": 11,
+		"fat": 18,
+		"carbs": 23
+	},
+	{
+		"name": "bắp rang bơ",
+		"calo_per_100g": 387,
+		"protein": 13,
+		"fat": 28,
+		"carbs": 50
+	},
+	{
+		"name": "snack khoai tây",
+		"calo_per_100g": 536,
+		"protein": 7,
+		"fat": 34,
+		"carbs": 53
+	},
+	{
+		"name": "bánh tráng trộn",
+		"calo_per_100g": 300,
+		"protein": 8,
+		"fat": 15,
+		"carbs": 35
+	},
+	{
+		"name": "bánh tráng cuốn",
+		"calo_per_100g": 280,
+		"protein": 7,
+		"fat": 12,
+		"carbs": 38
+	},
+	{
+		"name": "xiên bẩn",
+		"calo_per_100g": 250,
+		"protein": 10,
+		"fat": 15,
+		"carbs": 20
+	},
+	{
+		"name": "cá viên chiên",
+		"calo_per_100g": 230,
+		"protein": 9,
+		"fat": 14,
+		"carbs": 18
+	},
+	{
+		"name": "xúc xích chiên",
+		"calo_per_100g": 310,
+		"protein": 11,
+		"fat": 27,
+		"carbs": 4
+	},
+	{
+		"name": "đậu hũ luộc",
+		"calo_per_100g": 76,
+		"protein": 8,
+		"fat": 4.8,
+		"carbs": 1.9
+	},
+	{
+		"name": "đậu hũ chiên",
+		"calo_per_100g": 270,
+		"protein": 12,
+		"fat": 20,
+		"carbs": 8
+	},
+	{
+		"name": "đậu hũ sốt cà",
+		"calo_per_100g": 150,
+		"protein": 8,
+		"fat": 8,
+		"carbs": 10
+	},
+	{
+		"name": "rau củ xào chay",
+		"calo_per_100g": 120,
+		"protein": 3,
+		"fat": 7,
+		"carbs": 12
+	},
+	{
+		"name": "cơm chay",
+		"calo_per_100g": 140,
+		"protein": 4,
+		"fat": 2,
+		"carbs": 28
+	},
+	{
+		"name": "sữa tươi không đường",
+		"calo_per_100g": 42,
+		"protein": 3.4,
+		"fat": 1,
+		"carbs": 5
+	},
+	{
+		"name": "sữa tươi có đường",
+		"calo_per_100g": 60,
+		"protein": 3.2,
+		"fat": 1.5,
+		"carbs": 9
+	},
+	{
+		"name": "sữa đậu nành",
+		"calo_per_100g": 54,
+		"protein": 3.3,
+		"fat": 1.8,
+		"carbs": 6
+	},
+	{
+		"name": "sữa hạt óc chó",
+		"calo_per_100g": 70,
+		"protein": 2,
+		"fat": 5,
+		"carbs": 5
+	},
+
+	{
+		"name": "sữa chua không đường",
+		"calo_per_100g": 59,
+		"protein": 10,
+		"fat": 0.4,
+		"carbs": 3.6
+	},
+	{
+		"name": "sữa chua có đường",
+		"calo_per_100g": 95,
+		"protein": 3.5,
+		"fat": 3,
+		"carbs": 13
+	},
+	{
+		"name": "sữa chua uống",
+		"calo_per_100g": 80,
+		"protein": 3,
+		"fat": 2,
+		"carbs": 12
+	},
+
+	{
+		"name": "phô mai con bò cười",
+		"calo_per_100g": 250,
+		"protein": 11,
+		"fat": 21,
+		"carbs": 4
+	},
+	{
+		"name": "phô mai mozzarella",
+		"calo_per_100g": 280,
+		"protein": 28,
+		"fat": 17,
+		"carbs": 3
+	},
+	{
+		"name": "phô mai cheddar",
+		"calo_per_100g": 400,
+		"protein": 25,
+		"fat": 33,
+		"carbs": 1
+	},
+	{
+		"name": "hạnh nhân",
+		"calo_per_100g": 579,
+		"protein": 21,
+		"fat": 50,
+		"carbs": 22
+	},
+	{
+		"name": "óc chó",
+		"calo_per_100g": 654,
+		"protein": 15,
+		"fat": 65,
+		"carbs": 14
+	},
+	{
+		"name": "hạt điều",
+		"calo_per_100g": 553,
+		"protein": 18,
+		"fat": 44,
+		"carbs": 30
+	},
+	{
+		"name": "hạt dẻ cười",
+		"calo_per_100g": 560,
+		"protein": 20,
+		"fat": 45,
+		"carbs": 28
+	},
+	{
+		"name": "hạt chia",
+		"calo_per_100g": 486,
+		"protein": 17,
+		"fat": 31,
+		"carbs": 42
+	},
+	{
+		"name": "hạt lanh",
+		"calo_per_100g": 534,
+		"protein": 18,
+		"fat": 42,
+		"carbs": 29
+	},
+
+	{
+		"name": "nho khô",
+		"calo_per_100g": 299,
+		"protein": 3.1,
+		"fat": 0.5,
+		"carbs": 79
+	},
+	{
+		"name": "mít sấy",
+		"calo_per_100g": 360,
+		"protein": 3,
+		"fat": 2,
+		"carbs": 85
+	},
+	{
+		"name": "chuối sấy",
+		"calo_per_100g": 350,
+		"protein": 4,
+		"fat": 1,
+		"carbs": 88
+	},
+	{
+		"name": "phở bò tái",
+		"calo_per_100g": 460,
+		"protein": 22,
+		"fat": 14,
+		"carbs": 60
+	},
+	{
+		"name": "phở bò chín",
+		"calo_per_100g": 480,
+		"protein": 24,
+		"fat": 15,
+		"carbs": 62
+	},
+	{
+		"name": "phở gà",
+		"calo_per_100g": 410,
+		"protein": 18,
+		"fat": 10,
+		"carbs": 55
+	},
+
+	{
+		"name": "bún bò huế",
+		"calo_per_100g": 520,
+		"protein": 20,
+		"fat": 18,
+		"carbs": 60
+	},
+	{
+		"name": "bún riêu cua",
+		"calo_per_100g": 450,
+		"protein": 16,
+		"fat": 14,
+		"carbs": 58
+	},
+	{
+		"name": "bún thịt nướng",
+		"calo_per_100g": 550,
+		"protein": 22,
+		"fat": 20,
+		"carbs": 65
+	},
+
+	{
+		"name": "hủ tiếu nam vang",
+		"calo_per_100g": 500,
+		"protein": 20,
+		"fat": 15,
+		"carbs": 60
+	},
+	{
+		"name": "miến gà",
+		"calo_per_100g": 320,
+		"protein": 15,
+		"fat": 6,
+		"carbs": 45
+	},
+	{
+		"name": "bánh bông lan",
+		"calo_per_100g": 297,
+		"protein": 5,
+		"fat": 7,
+		"carbs": 55
+	},
+	{
+		"name": "bánh flan",
+		"calo_per_100g": 150,
+		"protein": 5,
+		"fat": 5,
+		"carbs": 22
+	},
+	{
+		"name": "chè đậu xanh",
+		"calo_per_100g": 180,
+		"protein": 4,
+		"fat": 3,
+		"carbs": 35
+	},
+	{
+		"name": "chè trôi nước",
+		"calo_per_100g": 220,
+		"protein": 3,
+		"fat": 6,
+		"carbs": 40
+	},
+	{
+		"name": "kem vani",
+		"calo_per_100g": 207,
+		"protein": 4,
+		"fat": 11,
+		"carbs": 24
+	},
+	{
+		"name": "bánh bông lan",
+		"calo_per_100g": 297,
+		"protein": 5,
+		"fat": 7,
+		"carbs": 55
+	},
+	{
+		"name": "bánh flan",
+		"calo_per_100g": 150,
+		"protein": 5,
+		"fat": 5,
+		"carbs": 22
+	},
+	{
+		"name": "chè đậu xanh",
+		"calo_per_100g": 180,
+		"protein": 4,
+		"fat": 3,
+		"carbs": 35
+	},
+	{
+		"name": "chè trôi nước",
+		"calo_per_100g": 220,
+		"protein": 3,
+		"fat": 6,
+		"carbs": 40
+	},
+	{
+		"name": "kem vani",
+		"calo_per_100g": 207,
+		"protein": 4,
+		"fat": 11,
+		"carbs": 24
+	}
+
+]
